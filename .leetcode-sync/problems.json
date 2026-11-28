@@ -540,6 +540,503 @@
           "hash": "475cbdb53d55a058916d2f26046be261ceb1d4c33cb8556ff97a8abfcc171a5a"
         }
       }
+    },
+    "plus-one": {
+      "id": 66,
+      "title": "Plus One",
+      "slug": "plus-one",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Math"
+      ],
+      "dir": "0066-plus-one",
+      "firstSolvedAt": 1774029657,
+      "solutions": {
+        "java": {
+          "file": "0066-plus-one/plus-one.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "43.3 MB",
+          "memoryPct": 33.4,
+          "submittedAt": 1774029657,
+          "hash": "5d16cca299a06107e035ef762d7389210974f5264ff7aed0869b6de097013511"
+        }
+      }
+    },
+    "sqrtx": {
+      "id": 69,
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "Binary Search",
+        "Newton's Method"
+      ],
+      "dir": "0069-sqrtx",
+      "firstSolvedAt": 1795853059,
+      "solutions": {
+        "java": {
+          "file": "0069-sqrtx/sqrtx.java",
+          "lang": "Java",
+          "runtime": "2 ms",
+          "runtimePct": 70.4,
+          "memory": "42 MB",
+          "memoryPct": 86.8,
+          "submittedAt": 1795853059,
+          "hash": "de3c5088fa9ddac5f3b9cc188b6541b37d96a4539c0b12ad5fe5048ddf35d4ed"
+        }
+      }
+    },
+    "set-matrix-zeroes": {
+      "id": 73,
+      "title": "Set Matrix Zeroes",
+      "slug": "set-matrix-zeroes",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Matrix"
+      ],
+      "dir": "0073-set-matrix-zeroes",
+      "firstSolvedAt": 1783260515,
+      "solutions": {
+        "java": {
+          "file": "0073-set-matrix-zeroes/set-matrix-zeroes.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 99.7,
+          "memory": "47.5 MB",
+          "memoryPct": 38.1,
+          "submittedAt": 1783260515,
+          "hash": "eb9c251e0896307790a673cc5ca50dd84f90eedeaf01c102eb16b4aa75b64e66"
+        }
+      }
+    },
+    "sort-colors": {
+      "id": 75,
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
+      ],
+      "dir": "0075-sort-colors",
+      "firstSolvedAt": 1782647715,
+      "solutions": {
+        "java": {
+          "file": "0075-sort-colors/sort-colors.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "43.5 MB",
+          "memoryPct": 15.5,
+          "submittedAt": 1782647715,
+          "hash": "56c71eba6e39a36f2b95cf26e93b9f58e954687eba91675f6284149918cdf29e"
+        }
+      }
+    },
+    "remove-duplicates-from-sorted-array-ii": {
+      "id": 80,
+      "title": "Remove Duplicates from Sorted Array II",
+      "slug": "remove-duplicates-from-sorted-array-ii",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "dir": "0080-remove-duplicates-from-sorted-array-ii",
+      "firstSolvedAt": 1781115056,
+      "solutions": {
+        "java": {
+          "file": "0080-remove-duplicates-from-sorted-array-ii/remove-duplicates-from-sorted-array-ii.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "48.7 MB",
+          "memoryPct": 18.5,
+          "submittedAt": 1781115056,
+          "hash": "89fa8d47746c9fff325117a7f21d6a29695feb5f5d625dc513069bc76a8cbd25"
+        }
+      }
+    },
+    "search-in-rotated-sorted-array-ii": {
+      "id": 81,
+      "title": "Search in Rotated Sorted Array II",
+      "slug": "search-in-rotated-sorted-array-ii",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "dir": "0081-search-in-rotated-sorted-array-ii",
+      "firstSolvedAt": 1785078864,
+      "solutions": {
+        "java": {
+          "file": "0081-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "45.1 MB",
+          "memoryPct": 11.8,
+          "submittedAt": 1785078864,
+          "hash": "5ebd6806436c6cc931012ab80844dc5a80b4f732b5df694f1dad0fac48fd79c6"
+        }
+      }
+    },
+    "merge-sorted-array": {
+      "id": 88,
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "dir": "0088-merge-sorted-array",
+      "firstSolvedAt": 1774032385,
+      "solutions": {
+        "java": {
+          "file": "0088-merge-sorted-array/merge-sorted-array.java",
+          "lang": "Java",
+          "runtime": "4 ms",
+          "runtimePct": 15.9,
+          "memory": "44.1 MB",
+          "memoryPct": 6.2,
+          "submittedAt": 1774032385,
+          "hash": "78251bcdcce14ef56828d514ff1b5effb5294485ad11813acf4cbb52f9128c46"
+        }
+      }
+    },
+    "binary-tree-inorder-traversal": {
+      "id": 94,
+      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-inorder-traversal",
+      "difficulty": "Easy",
+      "tags": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "dir": "0094-binary-tree-inorder-traversal",
+      "firstSolvedAt": 1793638682,
+      "solutions": {
+        "java": {
+          "file": "0094-binary-tree-inorder-traversal/binary-tree-inorder-traversal.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "42.8 MB",
+          "memoryPct": 45.9,
+          "submittedAt": 1793638682,
+          "hash": "186dbc298802a033c57d2ddf6c71b775b1bdc921a7e01697b725cca0317c1724"
+        }
+      }
+    },
+    "binary-tree-level-order-traversal": {
+      "id": 102,
+      "title": "Binary Tree Level Order Traversal",
+      "slug": "binary-tree-level-order-traversal",
+      "difficulty": "Medium",
+      "tags": [
+        "Tree",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "dir": "0102-binary-tree-level-order-traversal",
+      "firstSolvedAt": 1793642033,
+      "solutions": {
+        "java": {
+          "file": "0102-binary-tree-level-order-traversal/binary-tree-level-order-traversal.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 98.9,
+          "memory": "46.4 MB",
+          "memoryPct": 63.6,
+          "submittedAt": 1793642033,
+          "hash": "339881ffb167ba2064cded29eb5570e36ca5d9882107e920dcab18deb5eb38c0"
+        }
+      }
+    },
+    "pascals-triangle": {
+      "id": 118,
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "dir": "0118-pascals-triangle",
+      "firstSolvedAt": 1782887982,
+      "solutions": {
+        "java": {
+          "file": "0118-pascals-triangle/pascals-triangle.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 97.1,
+          "memory": "43.5 MB",
+          "memoryPct": 12.8,
+          "submittedAt": 1782887982,
+          "hash": "746e37ec248ab99eb0a11223c9870b9b8966095319c04931a758a2233322c51a"
+        }
+      }
+    },
+    "best-time-to-buy-and-sell-stock": {
+      "id": 121,
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "dir": "0121-best-time-to-buy-and-sell-stock",
+      "firstSolvedAt": 1793373389,
+      "solutions": {
+        "java": {
+          "file": "0121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.java",
+          "lang": "Java",
+          "runtime": "2 ms",
+          "runtimePct": 50.9,
+          "memory": "94.1 MB",
+          "memoryPct": 54.6,
+          "submittedAt": 1793373389,
+          "hash": "ecfee0e0d6f89d2b0edce8df8bfabaf64c1879ee2283ae27e7d8d8975a3a41c9"
+        }
+      }
+    },
+    "longest-consecutive-sequence": {
+      "id": 128,
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Union-Find"
+      ],
+      "dir": "0128-longest-consecutive-sequence",
+      "firstSolvedAt": 1782821750,
+      "solutions": {
+        "java": {
+          "file": "0128-longest-consecutive-sequence/longest-consecutive-sequence.java",
+          "lang": "Java",
+          "runtime": "36 ms",
+          "runtimePct": 19.3,
+          "memory": "95.9 MB",
+          "memoryPct": 10.1,
+          "submittedAt": 1782821750,
+          "hash": "45cacb1db296a8e8258582f19bbff00e376e0002c9d48e090fb87b2ca0450fe4"
+        }
+      }
+    },
+    "single-number": {
+      "id": 136,
+      "title": "Single Number",
+      "slug": "single-number",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "dir": "0136-single-number",
+      "firstSolvedAt": 1780977029,
+      "solutions": {
+        "java": {
+          "file": "0136-single-number/single-number.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 99.9,
+          "memory": "47 MB",
+          "memoryPct": 20.2,
+          "submittedAt": 1780977029,
+          "hash": "69362e676b0d02f5f08283b55298a8b72b1f00eab1be0f7a37ee5e2ecadd78ca"
+        }
+      }
+    },
+    "linked-list-cycle": {
+      "id": 141,
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "dir": "0141-linked-list-cycle",
+      "firstSolvedAt": 1794410478,
+      "solutions": {
+        "java": {
+          "file": "0141-linked-list-cycle/linked-list-cycle.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "46.3 MB",
+          "memoryPct": 57.6,
+          "submittedAt": 1794410478,
+          "hash": "d4081a0a850f308ec05709f8cce1ca229eb7b24573e4ff18e50b2dbf7d0439c2"
+        }
+      }
+    },
+    "binary-tree-preorder-traversal": {
+      "id": 144,
+      "title": "Binary Tree Preorder Traversal",
+      "slug": "binary-tree-preorder-traversal",
+      "difficulty": "Easy",
+      "tags": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "dir": "0144-binary-tree-preorder-traversal",
+      "firstSolvedAt": 1793639667,
+      "solutions": {
+        "java": {
+          "file": "0144-binary-tree-preorder-traversal/binary-tree-preorder-traversal.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "42.7 MB",
+          "memoryPct": 56.9,
+          "submittedAt": 1793639667,
+          "hash": "0e18c264f38b3840eb788352f94e9aebe12d95f8924c633fe2cf80169a2e75aa"
+        }
+      }
+    },
+    "binary-tree-postorder-traversal": {
+      "id": 145,
+      "title": "Binary Tree Postorder Traversal",
+      "slug": "binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "tags": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "dir": "0145-binary-tree-postorder-traversal",
+      "firstSolvedAt": 1793639957,
+      "solutions": {
+        "java": {
+          "file": "0145-binary-tree-postorder-traversal/binary-tree-postorder-traversal.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "42.2 MB",
+          "memoryPct": 97.3,
+          "submittedAt": 1793639957,
+          "hash": "3e65f29202f8483e2147d0185e33d293288ac10f0306d4d03e5ab484384e3b8a"
+        }
+      }
+    },
+    "maximum-product-subarray": {
+      "id": 152,
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "dir": "0152-maximum-product-subarray",
+      "firstSolvedAt": 1782528729,
+      "solutions": {
+        "java": {
+          "file": "0152-maximum-product-subarray/maximum-product-subarray.java",
+          "lang": "Java",
+          "runtime": "2 ms",
+          "runtimePct": 80.2,
+          "memory": "47.2 MB",
+          "memoryPct": 20.7,
+          "submittedAt": 1782528729,
+          "hash": "dae6f35b4784d23a9277b5b83aaeab2e6bfb7acf552e61222e4ae1601d0c6dc3"
+        }
+      }
+    },
+    "find-minimum-in-rotated-sorted-array": {
+      "id": 153,
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "dir": "0153-find-minimum-in-rotated-sorted-array",
+      "firstSolvedAt": 1785079389,
+      "solutions": {
+        "java": {
+          "file": "0153-find-minimum-in-rotated-sorted-array/find-minimum-in-rotated-sorted-array.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "43.8 MB",
+          "memoryPct": 15.7,
+          "submittedAt": 1785079389,
+          "hash": "4b670fba76b41c5fcf8a2041f3e85e94a2c8a06ece5f2d36decf8123e519d90c"
+        }
+      }
+    },
+    "find-peak-element": {
+      "id": 162,
+      "title": "Find Peak Element",
+      "slug": "find-peak-element",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "dir": "0162-find-peak-element",
+      "firstSolvedAt": 1785474380,
+      "solutions": {
+        "java": {
+          "file": "0162-find-peak-element/find-peak-element.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "44.2 MB",
+          "memoryPct": 21.2,
+          "submittedAt": 1785474380,
+          "hash": "4500d7c9d06c8720437025f81dc3f093d2f748a4f20b6b0bc3f506e12a4c42a8"
+        }
+      }
+    },
+    "two-sum-ii-input-array-is-sorted": {
+      "id": 167,
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search"
+      ],
+      "dir": "0167-two-sum-ii-input-array-is-sorted",
+      "firstSolvedAt": 1774370335,
+      "solutions": {
+        "java": {
+          "file": "0167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.java",
+          "lang": "Java",
+          "runtime": "2 ms",
+          "runtimePct": 98.3,
+          "memory": "48.6 MB",
+          "memoryPct": 14,
+          "submittedAt": 1774370335,
+          "hash": "76ea76fe17a7c58b3bcd8de83968f32f5ff143cf4529ddac230bea078094b6e2"
+        }
+      }
     }
   }
 }

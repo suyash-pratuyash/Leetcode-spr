@@ -4,7 +4,7 @@ My DSA and Leetcode solutions.
 <!-- LC-SYNC:START -->
 ## LeetCode progress
 
-![Solved](https://img.shields.io/badge/Solved-22-blue) ![Easy](https://img.shields.io/badge/Easy-10-brightgreen) ![Medium](https://img.shields.io/badge/Medium-11-orange) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Solved](https://img.shields.io/badge/Solved-42-blue) ![Easy](https://img.shields.io/badge/Easy-20-brightgreen) ![Medium](https://img.shields.io/badge/Medium-21-orange) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ### Recently solved
 
@@ -12,14 +12,14 @@ My DSA and Leetcode solutions.
 |---|---|---|---|---|---|
 | 2026-11-28 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/README.md) | Medium | Java | 47 ms | 47.6 MB |
 | 2026-11-28 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium | Java | 3 ms | 46.1 MB |
+| 2026-11-28 | [Sqrt(x)](0069-sqrtx/README.md) | Easy | Java | 2 ms | 42 MB |
 | 2026-11-16 | [Valid Parentheses](0020-valid-parentheses/README.md) | Easy | Java | 3 ms | 42.9 MB |
 | 2026-11-11 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium | Java | 0 ms | 42.9 MB |
 | 2026-11-11 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | Java | 0 ms | 43.7 MB |
+| 2026-11-11 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | Java | 0 ms | 46.3 MB |
 | 2026-11-09 | [Reverse Integer](0007-reverse-integer/README.md) | Medium | Java | 3 ms | 42.5 MB |
-| 2026-08-31 | [Longest Common Prefix](0014-longest-common-prefix/README.md) | Easy | Java | 1 ms | 43.4 MB |
-| 2026-08-31 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Hard | Java | 8 ms | 49.2 MB |
-| 2026-08-31 | [Two Sum](0001-two-sum/README.md) | Easy | Java | 2 ms | 47.1 MB |
-| 2026-07-26 | [Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array/README.md) | Medium | Java | 0 ms | 43.6 MB |
+| 2026-11-02 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | Java | 1 ms | 46.4 MB |
+| 2026-11-02 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | Java | 0 ms | 42.2 MB |
 
 ### All problems
 
@@ -47,6 +47,26 @@ My DSA and Leetcode solutions.
 | 49 | [Group Anagrams](0049-group-anagrams/README.md) | Medium | Array, Hash Table, String, Sorting | [Java](0049-group-anagrams/group-anagrams.java) |
 | 53 | [Maximum Subarray](0053-maximum-subarray/README.md) | Medium | Array, Divide and Conquer, Dynamic Programming | [Java](0053-maximum-subarray/maximum-subarray.java) |
 | 58 | [Length of Last Word](0058-length-of-last-word/README.md) | Easy | String | [Java](0058-length-of-last-word/length-of-last-word.java) |
+| 66 | [Plus One](0066-plus-one/README.md) | Easy | Array, Math | [Java](0066-plus-one/plus-one.java) |
+| 69 | [Sqrt(x)](0069-sqrtx/README.md) | Easy | Math, Binary Search, Newton's Method | [Java](0069-sqrtx/sqrtx.java) |
+| 73 | [Set Matrix Zeroes](0073-set-matrix-zeroes/README.md) | Medium | Array, Hash Table, Matrix | [Java](0073-set-matrix-zeroes/set-matrix-zeroes.java) |
+| 75 | [Sort Colors](0075-sort-colors/README.md) | Medium | Array, Two Pointers, Sorting, Quicksort, Bubble Sort | [Java](0075-sort-colors/sort-colors.java) |
+| 80 | [Remove Duplicates from Sorted Array II](0080-remove-duplicates-from-sorted-array-ii/README.md) | Medium | Array, Two Pointers | [Java](0080-remove-duplicates-from-sorted-array-ii/remove-duplicates-from-sorted-array-ii.java) |
+| 81 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/README.md) | Medium | Array, Binary Search | [Java](0081-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.java) |
+| 88 | [Merge Sorted Array](0088-merge-sorted-array/README.md) | Easy | Array, Two Pointers, Sorting | [Java](0088-merge-sorted-array/merge-sorted-array.java) |
+| 94 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree | [Java](0094-binary-tree-inorder-traversal/binary-tree-inorder-traversal.java) |
+| 102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree | [Java](0102-binary-tree-level-order-traversal/binary-tree-level-order-traversal.java) |
+| 118 | [Pascal's Triangle](0118-pascals-triangle/README.md) | Easy | Array, Dynamic Programming | [Java](0118-pascals-triangle/pascals-triangle.java) |
+| 121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Array, Dynamic Programming | [Java](0121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.java) |
+| 128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium | Array, Hash Table, Union-Find | [Java](0128-longest-consecutive-sequence/longest-consecutive-sequence.java) |
+| 136 | [Single Number](0136-single-number/README.md) | Easy | Array, Bit Manipulation | [Java](0136-single-number/single-number.java) |
+| 141 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm | [Java](0141-linked-list-cycle/linked-list-cycle.java) |
+| 144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree | [Java](0144-binary-tree-preorder-traversal/binary-tree-preorder-traversal.java) |
+| 145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree | [Java](0145-binary-tree-postorder-traversal/binary-tree-postorder-traversal.java) |
+| 152 | [Maximum Product Subarray](0152-maximum-product-subarray/README.md) | Medium | Array, Dynamic Programming | [Java](0152-maximum-product-subarray/maximum-product-subarray.java) |
+| 153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Array, Binary Search | [Java](0153-find-minimum-in-rotated-sorted-array/find-minimum-in-rotated-sorted-array.java) |
+| 162 | [Find Peak Element](0162-find-peak-element/README.md) | Medium | Array, Binary Search | [Java](0162-find-peak-element/find-peak-element.java) |
+| 167 | [Two Sum II - Input Array Is Sorted](0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Array, Two Pointers, Binary Search | [Java](0167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.java) |
 
 <sub>Generated by LeetCode → GitHub Sync. Last submission: 2026-11-28.</sub>
 <!-- LC-SYNC:END -->
