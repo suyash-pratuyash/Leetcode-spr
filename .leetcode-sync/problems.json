@@ -50,6 +50,496 @@
           "hash": "b028004fe93494f1269553bd11bd78cdbcd17818971bf99ed00c6dfc66ad53c5"
         }
       }
+    },
+    "two-sum": {
+      "id": 1,
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "dir": "0001-two-sum",
+      "firstSolvedAt": 1788185088,
+      "solutions": {
+        "java": {
+          "file": "0001-two-sum/two-sum.java",
+          "lang": "Java",
+          "runtime": "2 ms",
+          "runtimePct": 99.4,
+          "memory": "47.1 MB",
+          "memoryPct": 21.6,
+          "submittedAt": 1788185088,
+          "hash": "9f2b5617f89d224da319f2fcddefbdf5009c1551a0daa5130c059a0ce21677b2"
+        }
+      }
+    },
+    "median-of-two-sorted-arrays": {
+      "id": 4,
+      "title": "Median of Two Sorted Arrays",
+      "slug": "median-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer"
+      ],
+      "dir": "0004-median-of-two-sorted-arrays",
+      "firstSolvedAt": 1788185994,
+      "solutions": {
+        "java": {
+          "file": "0004-median-of-two-sorted-arrays/median-of-two-sorted-arrays.java",
+          "lang": "Java",
+          "runtime": "8 ms",
+          "runtimePct": 17.6,
+          "memory": "49.2 MB",
+          "memoryPct": 5.4,
+          "submittedAt": 1788185994,
+          "hash": "6b6c88fb908c45b6bf74b54aca0827cdb075d76a20ec192a7da1124fa8e825e6"
+        }
+      }
+    },
+    "reverse-integer": {
+      "id": 7,
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "difficulty": "Medium",
+      "tags": [
+        "Math"
+      ],
+      "dir": "0007-reverse-integer",
+      "firstSolvedAt": 1794209575,
+      "solutions": {
+        "java": {
+          "file": "0007-reverse-integer/reverse-integer.java",
+          "lang": "Java",
+          "runtime": "3 ms",
+          "runtimePct": 6.1,
+          "memory": "42.5 MB",
+          "memoryPct": 31.7,
+          "submittedAt": 1794209575,
+          "hash": "c9c16f76e5458aa1a8ff251b6d170fd5e5a00d1b5093a0251a61a46b27165962"
+        }
+      }
+    },
+    "palindrome-number": {
+      "id": 9,
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "difficulty": "Easy",
+      "tags": [
+        "Math"
+      ],
+      "dir": "0009-palindrome-number",
+      "firstSolvedAt": 1774109834,
+      "solutions": {
+        "java": {
+          "file": "0009-palindrome-number/palindrome-number.java",
+          "lang": "Java",
+          "runtime": "4 ms",
+          "runtimePct": 100,
+          "memory": "46.2 MB",
+          "memoryPct": 6.5,
+          "submittedAt": 1774109834,
+          "hash": "08398810f6fbb7819e792f26d05abf733b95cc1390e8258f370b93bc30f1f3ba"
+        }
+      }
+    },
+    "container-with-most-water": {
+      "id": 11,
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Greedy"
+      ],
+      "dir": "0011-container-with-most-water",
+      "firstSolvedAt": 1783261485,
+      "solutions": {
+        "java": {
+          "file": "0011-container-with-most-water/container-with-most-water.java",
+          "lang": "Java",
+          "runtime": "5 ms",
+          "runtimePct": 83.7,
+          "memory": "77.6 MB",
+          "memoryPct": 11.1,
+          "submittedAt": 1783261485,
+          "hash": "2dcf6bae487114287a2234c784bd96231ee1de1efc6673d76b29c20566b10992"
+        }
+      }
+    },
+    "longest-common-prefix": {
+      "id": 14,
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "dir": "0014-longest-common-prefix",
+      "firstSolvedAt": 1788187514,
+      "solutions": {
+        "java": {
+          "file": "0014-longest-common-prefix/longest-common-prefix.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 59.9,
+          "memory": "43.4 MB",
+          "memoryPct": 8.1,
+          "submittedAt": 1788187514,
+          "hash": "139e1f2bd30fb0b4b2fe4a18d97ab5e65083590b527e34af5460a5a125f38eb5"
+        }
+      }
+    },
+    "3sum": {
+      "id": 15,
+      "title": "3Sum",
+      "slug": "3sum",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "dir": "0015-3sum",
+      "firstSolvedAt": 1782738474,
+      "solutions": {
+        "java": {
+          "file": "0015-3sum/3sum.java",
+          "lang": "Java",
+          "runtime": "28 ms",
+          "runtimePct": 97.5,
+          "memory": "59.1 MB",
+          "memoryPct": 35.3,
+          "submittedAt": 1782738474,
+          "hash": "500a3673c6539bd6db18c6ca880dc0dac3e135bf4847e708efc00b0d403224b9"
+        }
+      }
+    },
+    "remove-nth-node-from-end-of-list": {
+      "id": 19,
+      "title": "Remove Nth Node From End of List",
+      "slug": "remove-nth-node-from-end-of-list",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "dir": "0019-remove-nth-node-from-end-of-list",
+      "firstSolvedAt": 1794427282,
+      "solutions": {
+        "java": {
+          "file": "0019-remove-nth-node-from-end-of-list/remove-nth-node-from-end-of-list.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "42.9 MB",
+          "memoryPct": 71.4,
+          "submittedAt": 1794427282,
+          "hash": "f21ebbb7b8ab8e9e78ae8223b1da70ad74022b5dc06cbba9316c8557a6d6fad0"
+        }
+      }
+    },
+    "valid-parentheses": {
+      "id": 20,
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "difficulty": "Easy",
+      "tags": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "dir": "0020-valid-parentheses",
+      "firstSolvedAt": 1794811130,
+      "solutions": {
+        "java": {
+          "file": "0020-valid-parentheses/valid-parentheses.java",
+          "lang": "Java",
+          "runtime": "3 ms",
+          "runtimePct": 86.4,
+          "memory": "42.9 MB",
+          "memoryPct": 68.6,
+          "submittedAt": 1794811130,
+          "hash": "682999498721d98d4b8c6d4641b363069c130462ee89044d272cacf50b396b34"
+        }
+      }
+    },
+    "merge-two-sorted-lists": {
+      "id": 21,
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "dir": "0021-merge-two-sorted-lists",
+      "firstSolvedAt": 1794411603,
+      "solutions": {
+        "java": {
+          "file": "0021-merge-two-sorted-lists/merge-two-sorted-lists.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "43.7 MB",
+          "memoryPct": 81.8,
+          "submittedAt": 1794411603,
+          "hash": "d43b09883e65e315fe2e689e100ebcd8b4ea4f198c0ba33eeea45fe23eedb0bf"
+        }
+      }
+    },
+    "remove-duplicates-from-sorted-array": {
+      "id": 26,
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "dir": "0026-remove-duplicates-from-sorted-array",
+      "firstSolvedAt": 1780586490,
+      "solutions": {
+        "java": {
+          "file": "0026-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 93.2,
+          "memory": "46.9 MB",
+          "memoryPct": 9.8,
+          "submittedAt": 1780586490,
+          "hash": "bd42328489a4dc879189192287cc36fd02c221634e3e7f12070ac8596f80eabd"
+        }
+      }
+    },
+    "remove-element": {
+      "id": 27,
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "dir": "0027-remove-element",
+      "firstSolvedAt": 1774034660,
+      "solutions": {
+        "java": {
+          "file": "0027-remove-element/remove-element.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "43.4 MB",
+          "memoryPct": 24.8,
+          "submittedAt": 1774034660,
+          "hash": "c3da8b7cd1bb73dd5ff97d1090ade8e1967c384ec1e59d55b28130398fe9256c"
+        }
+      }
+    },
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "id": 28,
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "tags": [
+        "Two Pointers",
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
+      ],
+      "dir": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "firstSolvedAt": 1775583155,
+      "solutions": {
+        "java": {
+          "file": "0028-find-the-index-of-the-first-occurrence-in-a-string/find-the-index-of-the-first-occurrence-in-a-string.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 57.3,
+          "memory": "43.1 MB",
+          "memoryPct": 21.4,
+          "submittedAt": 1775583155,
+          "hash": "300586cfe49143ea7a3e0b51166b6f79625e3fd61c573287563fe4926c582471"
+        }
+      }
+    },
+    "search-in-rotated-sorted-array": {
+      "id": 33,
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "dir": "0033-search-in-rotated-sorted-array",
+      "firstSolvedAt": 1785077799,
+      "solutions": {
+        "java": {
+          "file": "0033-search-in-rotated-sorted-array/search-in-rotated-sorted-array.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "43.6 MB",
+          "memoryPct": 32.7,
+          "submittedAt": 1785077799,
+          "hash": "400068dc0d1d72cb879f8c7f693cbf4209b0a0262d3059b2fc59e56562c51e09"
+        }
+      }
+    },
+    "find-first-and-last-position-of-element-in-sorted-array": {
+      "id": 34,
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "dir": "0034-find-first-and-last-position-of-element-in-sorted-array",
+      "firstSolvedAt": 1784204989,
+      "solutions": {
+        "java": {
+          "file": "0034-find-first-and-last-position-of-element-in-sorted-array/find-first-and-last-position-of-element-in-sorted-array.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "48.5 MB",
+          "memoryPct": 5.4,
+          "submittedAt": 1784204989,
+          "hash": "37e05738cf9a8980994f63203dc47b87105c438fd9a190ed8f72651146238a38"
+        }
+      }
+    },
+    "search-insert-position": {
+      "id": 35,
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "dir": "0035-search-insert-position",
+      "firstSolvedAt": 1784203031,
+      "solutions": {
+        "java": {
+          "file": "0035-search-insert-position/search-insert-position.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "44.7 MB",
+          "memoryPct": 26.4,
+          "submittedAt": 1784203031,
+          "hash": "2adc8f639ab7c4238b163cc9a0f5ec871699a319ffc1e40aa6970715c5f3d02d"
+        }
+      }
+    },
+    "rotate-image": {
+      "id": 48,
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Math",
+        "Matrix"
+      ],
+      "dir": "0048-rotate-image",
+      "firstSolvedAt": 1783331682,
+      "solutions": {
+        "java": {
+          "file": "0048-rotate-image/rotate-image.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "43.7 MB",
+          "memoryPct": 22.3,
+          "submittedAt": 1783331682,
+          "hash": "315a0d2981758279fe0b2fc92b02812c5ae866335aa31c9390c5411ac3fab023"
+        }
+      }
+    },
+    "group-anagrams": {
+      "id": 49,
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "dir": "0049-group-anagrams",
+      "firstSolvedAt": 1782889558,
+      "solutions": {
+        "java": {
+          "file": "0049-group-anagrams/group-anagrams.java",
+          "lang": "Java",
+          "runtime": "7 ms",
+          "runtimePct": 84,
+          "memory": "49.4 MB",
+          "memoryPct": 58.5,
+          "submittedAt": 1782889558,
+          "hash": "0e7de3e12905baf9ab7306915b9802c4b4fa9a851f7b09e34b87f80921a496d1"
+        }
+      }
+    },
+    "maximum-subarray": {
+      "id": 53,
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "dir": "0053-maximum-subarray",
+      "firstSolvedAt": 1782890537,
+      "solutions": {
+        "java": {
+          "file": "0053-maximum-subarray/maximum-subarray.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 100,
+          "memory": "77.3 MB",
+          "memoryPct": 17.8,
+          "submittedAt": 1782890537,
+          "hash": "2e37719054441608e42540b546b292b28157cc552a4400f966c440ab31d47a90"
+        }
+      }
+    },
+    "length-of-last-word": {
+      "id": 58,
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "difficulty": "Easy",
+      "tags": [
+        "String"
+      ],
+      "dir": "0058-length-of-last-word",
+      "firstSolvedAt": 1774685944,
+      "solutions": {
+        "java": {
+          "file": "0058-length-of-last-word/length-of-last-word.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 27,
+          "memory": "43.1 MB",
+          "memoryPct": 20.2,
+          "submittedAt": 1774685944,
+          "hash": "475cbdb53d55a058916d2f26046be261ceb1d4c33cb8556ff97a8abfcc171a5a"
+        }
+      }
     }
   }
 }
