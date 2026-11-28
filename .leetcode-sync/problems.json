@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "problems": {
+    "add-two-numbers": {
+      "id": 2,
+      "title": "Add Two Numbers",
+      "slug": "add-two-numbers",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List",
+        "Math",
+        "Recursion"
+      ],
+      "dir": "0002-add-two-numbers",
+      "firstSolvedAt": 1795856645,
+      "solutions": {
+        "java": {
+          "file": "0002-add-two-numbers/add-two-numbers.java",
+          "lang": "Java",
+          "runtime": "3 ms",
+          "runtimePct": 33,
+          "memory": "46.1 MB",
+          "memoryPct": 44.6,
+          "submittedAt": 1795856645,
+          "hash": "20e40f88b5bee58e00a2be00bd171123914b299e6d9c32cd763cd4017792a06a"
+        }
+      }
+    }
+  }
+}
