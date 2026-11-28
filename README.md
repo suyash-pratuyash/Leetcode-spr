@@ -4,12 +4,13 @@ My DSA and Leetcode solutions.
 <!-- LC-SYNC:START -->
 ## LeetCode progress
 
-![Solved](https://img.shields.io/badge/Solved-82-blue) ![Easy](https://img.shields.io/badge/Easy-45-brightgreen) ![Medium](https://img.shields.io/badge/Medium-36-orange) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Solved](https://img.shields.io/badge/Solved-83-blue) ![Easy](https://img.shields.io/badge/Easy-45-brightgreen) ![Medium](https://img.shields.io/badge/Medium-36-orange) ![Hard](https://img.shields.io/badge/Hard-2-red)
 
 ### Recently solved
 
 | Date | Problem | Difficulty | Language | Runtime | Memory |
 |---|---|---|---|---|---|
+| 2026-11-28 | [Department Top Three Salaries](0185-department-top-three-salaries/README.md) | Hard | MySQL | 855 ms | 0B |
 | 2026-11-28 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/README.md) | Medium | Java | 47 ms | 47.6 MB |
 | 2026-11-28 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium | Java | 3 ms | 46.1 MB |
 | 2026-11-28 | [Sqrt(x)](0069-sqrtx/README.md) | Easy | Java | 2 ms | 42 MB |
@@ -19,7 +20,6 @@ My DSA and Leetcode solutions.
 | 2026-11-16 | [Valid Parentheses](0020-valid-parentheses/README.md) | Easy | Java | 3 ms | 42.9 MB |
 | 2026-11-11 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium | Java | 0 ms | 42.9 MB |
 | 2026-11-11 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | Java | 0 ms | 43.7 MB |
-| 2026-11-11 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | Java | 0 ms | 46.3 MB |
 
 ### All problems
 
@@ -71,6 +71,7 @@ My DSA and Leetcode solutions.
 | 175 | [Combine Two Tables](0175-combine-two-tables/README.md) | Easy | Database | [MySQL](0175-combine-two-tables/combine-two-tables.sql) |
 | 181 | [Employees Earning More Than Their Managers](0181-employees-earning-more-than-their-managers/README.md) | Easy | Database | [MySQL](0181-employees-earning-more-than-their-managers/employees-earning-more-than-their-managers.sql) |
 | 183 | [Customers Who Never Order](0183-customers-who-never-order/README.md) | Easy | Database | [MySQL](0183-customers-who-never-order/customers-who-never-order.sql) |
+| 185 | [Department Top Three Salaries](0185-department-top-three-salaries/README.md) | Hard | Database | [MySQL](0185-department-top-three-salaries/department-top-three-salaries.sql) |
 | 189 | [Rotate Array](0189-rotate-array/README.md) | Medium | Array, Math, Two Pointers | [Java](0189-rotate-array/rotate-array.java) |
 | 197 | [Rising Temperature](0197-rising-temperature/README.md) | Easy | Database | [MySQL](0197-rising-temperature/rising-temperature.sql) |
 | 206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy | Linked List, Recursion | [Java](0206-reverse-linked-list/reverse-linked-list.java) |

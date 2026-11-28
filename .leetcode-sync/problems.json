@@ -2006,6 +2006,29 @@
           "hash": "f0f4dddd8d4ee8038d52ba4063bf77fc05b123d9a121dc383ee1e0b403053716"
         }
       }
+    },
+    "department-top-three-salaries": {
+      "id": 185,
+      "title": "Department Top Three Salaries",
+      "slug": "department-top-three-salaries",
+      "difficulty": "Hard",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0185-department-top-three-salaries",
+      "firstSolvedAt": 1795866446,
+      "solutions": {
+        "sql": {
+          "file": "0185-department-top-three-salaries/department-top-three-salaries.sql",
+          "lang": "MySQL",
+          "runtime": "855 ms",
+          "runtimePct": 91,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1795866446,
+          "hash": "68832b196afa1907a695577ccef9b75e9095b55964cf414dd957770b7f2fbb9c"
+        }
+      }
     }
   }
 }
