@@ -4,7 +4,7 @@ My DSA and Leetcode solutions.
 <!-- LC-SYNC:START -->
 ## LeetCode progress
 
-![Solved](https://img.shields.io/badge/Solved-42-blue) ![Easy](https://img.shields.io/badge/Easy-20-brightgreen) ![Medium](https://img.shields.io/badge/Medium-21-orange) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Solved](https://img.shields.io/badge/Solved-62-blue) ![Easy](https://img.shields.io/badge/Easy-33-brightgreen) ![Medium](https://img.shields.io/badge/Medium-28-orange) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ### Recently solved
 
@@ -13,13 +13,13 @@ My DSA and Leetcode solutions.
 | 2026-11-28 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/README.md) | Medium | Java | 47 ms | 47.6 MB |
 | 2026-11-28 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium | Java | 3 ms | 46.1 MB |
 | 2026-11-28 | [Sqrt(x)](0069-sqrtx/README.md) | Easy | Java | 2 ms | 42 MB |
+| 2026-11-21 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy | Java | 0 ms | 43.8 MB |
+| 2026-11-16 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium | MySQL | 319 ms | 0B |
 | 2026-11-16 | [Valid Parentheses](0020-valid-parentheses/README.md) | Easy | Java | 3 ms | 42.9 MB |
 | 2026-11-11 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium | Java | 0 ms | 42.9 MB |
 | 2026-11-11 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | Java | 0 ms | 43.7 MB |
 | 2026-11-11 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | Java | 0 ms | 46.3 MB |
-| 2026-11-09 | [Reverse Integer](0007-reverse-integer/README.md) | Medium | Java | 3 ms | 42.5 MB |
-| 2026-11-02 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | Java | 1 ms | 46.4 MB |
-| 2026-11-02 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | Java | 0 ms | 42.2 MB |
+| 2026-11-09 | [Move Zeroes](0283-move-zeroes/README.md) | Easy | Java | 3 ms | 47.5 MB |
 
 ### All problems
 
@@ -67,6 +67,26 @@ My DSA and Leetcode solutions.
 | 153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Array, Binary Search | [Java](0153-find-minimum-in-rotated-sorted-array/find-minimum-in-rotated-sorted-array.java) |
 | 162 | [Find Peak Element](0162-find-peak-element/README.md) | Medium | Array, Binary Search | [Java](0162-find-peak-element/find-peak-element.java) |
 | 167 | [Two Sum II - Input Array Is Sorted](0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Array, Two Pointers, Binary Search | [Java](0167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.java) |
+| 169 | [Majority Element](0169-majority-element/README.md) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [Java](0169-majority-element/majority-element.java) |
+| 175 | [Combine Two Tables](0175-combine-two-tables/README.md) | Easy | Database | [MySQL](0175-combine-two-tables/combine-two-tables.sql) |
+| 181 | [Employees Earning More Than Their Managers](0181-employees-earning-more-than-their-managers/README.md) | Easy | Database | [MySQL](0181-employees-earning-more-than-their-managers/employees-earning-more-than-their-managers.sql) |
+| 183 | [Customers Who Never Order](0183-customers-who-never-order/README.md) | Easy | Database | [MySQL](0183-customers-who-never-order/customers-who-never-order.sql) |
+| 189 | [Rotate Array](0189-rotate-array/README.md) | Medium | Array, Math, Two Pointers | [Java](0189-rotate-array/rotate-array.java) |
+| 197 | [Rising Temperature](0197-rising-temperature/README.md) | Easy | Database | [MySQL](0197-rising-temperature/rising-temperature.sql) |
+| 206 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy | Linked List, Recursion | [Java](0206-reverse-linked-list/reverse-linked-list.java) |
+| 217 | [Contains Duplicate](0217-contains-duplicate/README.md) | Easy | Array, Hash Table, Sorting | [Java](0217-contains-duplicate/contains-duplicate.java) |
+| 229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [Java](0229-majority-element-ii/majority-element-ii.java) |
+| 238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium | Array, Prefix Sum | [Java](0238-product-of-array-except-self/product-of-array-except-self.java) |
+| 242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy | Hash Table, String, Sorting | [Java](0242-valid-anagram/valid-anagram.java) |
+| 268 | [Missing Number](0268-missing-number/README.md) | Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | [Java](0268-missing-number/missing-number.java) |
+| 283 | [Move Zeroes](0283-move-zeroes/README.md) | Easy | Array, Two Pointers | [Java](0283-move-zeroes/move-zeroes.java) |
+| 347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect | [Java](0347-top-k-frequent-elements/top-k-frequent-elements.java) |
+| 383 | [Ransom Note](0383-ransom-note/README.md) | Easy | Hash Table, String, Counting | [Java](0383-ransom-note/ransom-note.java) |
+| 485 | [Max Consecutive Ones](0485-max-consecutive-ones/README.md) | Easy | Array | [Java](0485-max-consecutive-ones/max-consecutive-ones.java) |
+| 540 | [Single Element in a Sorted Array](0540-single-element-in-a-sorted-array/README.md) | Medium | Array, Binary Search | [Java](0540-single-element-in-a-sorted-array/single-element-in-a-sorted-array.java) |
+| 560 | [Subarray Sum Equals K](0560-subarray-sum-equals-k/README.md) | Medium | Array, Hash Table, Prefix Sum | [Java](0560-subarray-sum-equals-k/subarray-sum-equals-k.java) |
+| 570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium | Database | [MySQL](0570-managers-with-at-least-5-direct-reports/managers-with-at-least-5-direct-reports.sql) |
+| 577 | [Employee Bonus](0577-employee-bonus/README.md) | Easy | Database | [MySQL](0577-employee-bonus/employee-bonus.sql) |
 
 <sub>Generated by LeetCode → GitHub Sync. Last submission: 2026-11-28.</sub>
 <!-- LC-SYNC:END -->

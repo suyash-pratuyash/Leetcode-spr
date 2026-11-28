@@ -1037,6 +1037,501 @@
           "hash": "76ea76fe17a7c58b3bcd8de83968f32f5ff143cf4529ddac230bea078094b6e2"
         }
       }
+    },
+    "majority-element": {
+      "id": 169,
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
+      ],
+      "dir": "0169-majority-element",
+      "firstSolvedAt": 1772862793,
+      "solutions": {
+        "java": {
+          "file": "0169-majority-element/majority-element.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 99.9,
+          "memory": "55.8 MB",
+          "memoryPct": 77.3,
+          "submittedAt": 1772862793,
+          "hash": "5320a1e9fb6449c5ec063f9f6eb199b8e9040f2a5865f39bceb32852fb0b426f"
+        }
+      }
+    },
+    "combine-two-tables": {
+      "id": 175,
+      "title": "Combine Two Tables",
+      "slug": "combine-two-tables",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0175-combine-two-tables",
+      "firstSolvedAt": 1791815440,
+      "solutions": {
+        "sql": {
+          "file": "0175-combine-two-tables/combine-two-tables.sql",
+          "lang": "MySQL",
+          "runtime": "457 ms",
+          "runtimePct": 57.1,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1791815440,
+          "hash": "9eb4c42f9590f9441da79d004a0deb34302ab42b02432a703573c1fb3d781735"
+        }
+      }
+    },
+    "employees-earning-more-than-their-managers": {
+      "id": 181,
+      "title": "Employees Earning More Than Their Managers",
+      "slug": "employees-earning-more-than-their-managers",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0181-employees-earning-more-than-their-managers",
+      "firstSolvedAt": 1787632288,
+      "solutions": {
+        "sql": {
+          "file": "0181-employees-earning-more-than-their-managers/employees-earning-more-than-their-managers.sql",
+          "lang": "MySQL",
+          "runtime": "401 ms",
+          "runtimePct": 68,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1787632288,
+          "hash": "f7dc97099ed89627da42c30dce9c05d0a0b35aef2c65b64a92caf51922845187"
+        }
+      }
+    },
+    "customers-who-never-order": {
+      "id": 183,
+      "title": "Customers Who Never Order",
+      "slug": "customers-who-never-order",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0183-customers-who-never-order",
+      "firstSolvedAt": 1787630154,
+      "solutions": {
+        "sql": {
+          "file": "0183-customers-who-never-order/customers-who-never-order.sql",
+          "lang": "MySQL",
+          "runtime": "560 ms",
+          "runtimePct": 76.4,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1787630154,
+          "hash": "03a6ab43125948145e76556384d58053ba8afdb74767f2c7ba0d892b4e9bca6b"
+        }
+      }
+    },
+    "rotate-array": {
+      "id": 189,
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Math",
+        "Two Pointers"
+      ],
+      "dir": "0189-rotate-array",
+      "firstSolvedAt": 1780675122,
+      "solutions": {
+        "java": {
+          "file": "0189-rotate-array/rotate-array.java",
+          "lang": "Java",
+          "runtime": "2 ms",
+          "runtimePct": 99.9,
+          "memory": "63.5 MB",
+          "memoryPct": 100,
+          "submittedAt": 1780675122,
+          "hash": "810fd166dbb1266b9ee64c0eddc439c50aebaafb7d1a87a9da79fad62a7ad405"
+        }
+      }
+    },
+    "rising-temperature": {
+      "id": 197,
+      "title": "Rising Temperature",
+      "slug": "rising-temperature",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0197-rising-temperature",
+      "firstSolvedAt": 1791817828,
+      "solutions": {
+        "sql": {
+          "file": "0197-rising-temperature/rising-temperature.sql",
+          "lang": "MySQL",
+          "runtime": "555 ms",
+          "runtimePct": 45,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1791817828,
+          "hash": "d268d2a0c9afb8eb3a212eeb30ba5d18c2a9170f1737d5f38333df8a39134581"
+        }
+      }
+    },
+    "reverse-linked-list": {
+      "id": 206,
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "dir": "0206-reverse-linked-list",
+      "firstSolvedAt": 1795247407,
+      "solutions": {
+        "java": {
+          "file": "0206-reverse-linked-list/reverse-linked-list.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "43.8 MB",
+          "memoryPct": 65.7,
+          "submittedAt": 1795247407,
+          "hash": "5c050fe3e3251f4a147ab2eb466c64c978da8a12e9a0abb3a077cdc0e508ab32"
+        }
+      }
+    },
+    "contains-duplicate": {
+      "id": 217,
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "dir": "0217-contains-duplicate",
+      "firstSolvedAt": 1782826062,
+      "solutions": {
+        "java": {
+          "file": "0217-contains-duplicate/contains-duplicate.java",
+          "lang": "Java",
+          "runtime": "18 ms",
+          "runtimePct": 78.8,
+          "memory": "108.2 MB",
+          "memoryPct": 32.7,
+          "submittedAt": 1782826062,
+          "hash": "c55675ad7216a86b3662274c8bf690133b090466b2641ec293ac4bd8c856cda5"
+        }
+      }
+    },
+    "majority-element-ii": {
+      "id": 229,
+      "title": "Majority Element II",
+      "slug": "majority-element-ii",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
+      ],
+      "dir": "0229-majority-element-ii",
+      "firstSolvedAt": 1784560175,
+      "solutions": {
+        "java": {
+          "file": "0229-majority-element-ii/majority-element-ii.java",
+          "lang": "Java",
+          "runtime": "3 ms",
+          "runtimePct": 75.7,
+          "memory": "52.5 MB",
+          "memoryPct": 29.3,
+          "submittedAt": 1784560175,
+          "hash": "3a211f920401ca21e03c9363370984db7c07962a14145772a23d655609d11d4d"
+        }
+      }
+    },
+    "product-of-array-except-self": {
+      "id": 238,
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "dir": "0238-product-of-array-except-self",
+      "firstSolvedAt": 1782739995,
+      "solutions": {
+        "java": {
+          "file": "0238-product-of-array-except-self/product-of-array-except-self.java",
+          "lang": "Java",
+          "runtime": "2 ms",
+          "runtimePct": 93.9,
+          "memory": "72 MB",
+          "memoryPct": 17.1,
+          "submittedAt": 1782739995,
+          "hash": "e40aa673b789c5a868741a0db832cd52c22396a518842a13be23d0c86e9e76e0"
+        }
+      }
+    },
+    "valid-anagram": {
+      "id": 242,
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "dir": "0242-valid-anagram",
+      "firstSolvedAt": 1783605281,
+      "solutions": {
+        "java": {
+          "file": "0242-valid-anagram/valid-anagram.java",
+          "lang": "Java",
+          "runtime": "18 ms",
+          "runtimePct": 17.3,
+          "memory": "46.7 MB",
+          "memoryPct": 7.4,
+          "submittedAt": 1783605281,
+          "hash": "adfe7a52f0d5526bc29e0a907a610cee536981453401bbd12cb3a30e103679a1"
+        }
+      }
+    },
+    "missing-number": {
+      "id": 268,
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Binary Search",
+        "Bit Manipulation",
+        "Sorting"
+      ],
+      "dir": "0268-missing-number",
+      "firstSolvedAt": 1780854609,
+      "solutions": {
+        "java": {
+          "file": "0268-missing-number/missing-number.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "47.4 MB",
+          "memoryPct": 24.9,
+          "submittedAt": 1780854609,
+          "hash": "e31540f9841ab7f89871ca3320db3ea5287294bc72485bce61d6c68aa7cad520"
+        }
+      }
+    },
+    "move-zeroes": {
+      "id": 283,
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "dir": "0283-move-zeroes",
+      "firstSolvedAt": 1794247130,
+      "solutions": {
+        "java": {
+          "file": "0283-move-zeroes/move-zeroes.java",
+          "lang": "Java",
+          "runtime": "3 ms",
+          "runtimePct": 28.5,
+          "memory": "47.5 MB",
+          "memoryPct": 49,
+          "submittedAt": 1794247130,
+          "hash": "4fbcd27a27c55f6086f34f3319b5da003a488752e5a8a14715549c5323fc5916"
+        }
+      }
+    },
+    "top-k-frequent-elements": {
+      "id": 347,
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting",
+        "Quickselect"
+      ],
+      "dir": "0347-top-k-frequent-elements",
+      "firstSolvedAt": 1782884264,
+      "solutions": {
+        "java": {
+          "file": "0347-top-k-frequent-elements/top-k-frequent-elements.java",
+          "lang": "Java",
+          "runtime": "17 ms",
+          "runtimePct": 26.1,
+          "memory": "47.1 MB",
+          "memoryPct": 66.1,
+          "submittedAt": 1782884264,
+          "hash": "3ec4acd8d5c1d988e9bed76360e7c9b02b858c4a744f0c55ff29e2c1b951178e"
+        }
+      }
+    },
+    "ransom-note": {
+      "id": 383,
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "dir": "0383-ransom-note",
+      "firstSolvedAt": 1783004882,
+      "solutions": {
+        "java": {
+          "file": "0383-ransom-note/ransom-note.java",
+          "lang": "Java",
+          "runtime": "3 ms",
+          "runtimePct": 51.7,
+          "memory": "46.2 MB",
+          "memoryPct": 54.7,
+          "submittedAt": 1783004882,
+          "hash": "b21cffd6a30037d9ee2c0786f7b8f0078ae531a7d1597f328a817672f344dffa"
+        }
+      }
+    },
+    "max-consecutive-ones": {
+      "id": 485,
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "difficulty": "Easy",
+      "tags": [
+        "Array"
+      ],
+      "dir": "0485-max-consecutive-ones",
+      "firstSolvedAt": 1780855136,
+      "solutions": {
+        "java": {
+          "file": "0485-max-consecutive-ones/max-consecutive-ones.java",
+          "lang": "Java",
+          "runtime": "4 ms",
+          "runtimePct": 8.2,
+          "memory": "52 MB",
+          "memoryPct": 66.4,
+          "submittedAt": 1780855136,
+          "hash": "cde905e6dc68f529ec01769bb29de5527a269e34d95e0f98ba140faee2c20f41"
+        }
+      }
+    },
+    "single-element-in-a-sorted-array": {
+      "id": 540,
+      "title": "Single Element in a Sorted Array",
+      "slug": "single-element-in-a-sorted-array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "dir": "0540-single-element-in-a-sorted-array",
+      "firstSolvedAt": 1785469931,
+      "solutions": {
+        "java": {
+          "file": "0540-single-element-in-a-sorted-array/single-element-in-a-sorted-array.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 21.4,
+          "memory": "52.8 MB",
+          "memoryPct": 25.3,
+          "submittedAt": 1785469931,
+          "hash": "821bcff0b837ca519fd5dbe321435a908661537a4cf20ab892118c91b3f72af1"
+        }
+      }
+    },
+    "subarray-sum-equals-k": {
+      "id": 560,
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "dir": "0560-subarray-sum-equals-k",
+      "firstSolvedAt": 1783164774,
+      "solutions": {
+        "java": {
+          "file": "0560-subarray-sum-equals-k/subarray-sum-equals-k.java",
+          "lang": "Java",
+          "runtime": "23 ms",
+          "runtimePct": 93.8,
+          "memory": "49.2 MB",
+          "memoryPct": 5.7,
+          "submittedAt": 1783164774,
+          "hash": "2e2bff6ea324c3b1d45e73c3a593030dbcbf36a32e6ce45eb649093616f8b48d"
+        }
+      }
+    },
+    "managers-with-at-least-5-direct-reports": {
+      "id": 570,
+      "title": "Managers with at Least 5 Direct Reports",
+      "slug": "managers-with-at-least-5-direct-reports",
+      "difficulty": "Medium",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0570-managers-with-at-least-5-direct-reports",
+      "firstSolvedAt": 1794821165,
+      "solutions": {
+        "sql": {
+          "file": "0570-managers-with-at-least-5-direct-reports/managers-with-at-least-5-direct-reports.sql",
+          "lang": "MySQL",
+          "runtime": "319 ms",
+          "runtimePct": 91,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1794821165,
+          "hash": "538e6f93a3cd8d1b6862b1b587768c2298cf228914492cacc86255383611a144"
+        }
+      }
+    },
+    "employee-bonus": {
+      "id": 577,
+      "title": "Employee Bonus",
+      "slug": "employee-bonus",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0577-employee-bonus",
+      "firstSolvedAt": 1787630418,
+      "solutions": {
+        "sql": {
+          "file": "0577-employee-bonus/employee-bonus.sql",
+          "lang": "MySQL",
+          "runtime": "1028 ms",
+          "runtimePct": 70.3,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1787630418,
+          "hash": "b0b96fd734e66ed2da3e4f1917a8d0d4fbe6957ac707c2a6fc0852e69f6811f4"
+        }
+      }
     }
   }
 }
