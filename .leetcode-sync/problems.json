@@ -25,6 +25,31 @@
           "hash": "20e40f88b5bee58e00a2be00bd171123914b299e6d9c32cd763cd4017792a06a"
         }
       }
+    },
+    "longest-substring-without-repeating-characters": {
+      "id": 3,
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "dir": "0003-longest-substring-without-repeating-characters",
+      "firstSolvedAt": 1795856881,
+      "solutions": {
+        "java": {
+          "file": "0003-longest-substring-without-repeating-characters/longest-substring-without-repeating-characters.java",
+          "lang": "Java",
+          "runtime": "47 ms",
+          "runtimePct": 70.5,
+          "memory": "47.6 MB",
+          "memoryPct": 51.1,
+          "submittedAt": 1795856881,
+          "hash": "b028004fe93494f1269553bd11bd78cdbcd17818971bf99ed00c6dfc66ad53c5"
+        }
+      }
     }
   }
 }
