@@ -4,7 +4,7 @@ My DSA and Leetcode solutions.
 <!-- LC-SYNC:START -->
 ## LeetCode progress
 
-![Solved](https://img.shields.io/badge/Solved-62-blue) ![Easy](https://img.shields.io/badge/Easy-33-brightgreen) ![Medium](https://img.shields.io/badge/Medium-28-orange) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Solved](https://img.shields.io/badge/Solved-82-blue) ![Easy](https://img.shields.io/badge/Easy-45-brightgreen) ![Medium](https://img.shields.io/badge/Medium-36-orange) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ### Recently solved
 
@@ -14,12 +14,12 @@ My DSA and Leetcode solutions.
 | 2026-11-28 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium | Java | 3 ms | 46.1 MB |
 | 2026-11-28 | [Sqrt(x)](0069-sqrtx/README.md) | Easy | Java | 2 ms | 42 MB |
 | 2026-11-21 | [Reverse Linked List](0206-reverse-linked-list/README.md) | Easy | Java | 0 ms | 43.8 MB |
+| 2026-11-16 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | MySQL | 950 ms | 0B |
 | 2026-11-16 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium | MySQL | 319 ms | 0B |
 | 2026-11-16 | [Valid Parentheses](0020-valid-parentheses/README.md) | Easy | Java | 3 ms | 42.9 MB |
 | 2026-11-11 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium | Java | 0 ms | 42.9 MB |
 | 2026-11-11 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | Java | 0 ms | 43.7 MB |
 | 2026-11-11 | [Linked List Cycle](0141-linked-list-cycle/README.md) | Easy | Java | 0 ms | 46.3 MB |
-| 2026-11-09 | [Move Zeroes](0283-move-zeroes/README.md) | Easy | Java | 3 ms | 47.5 MB |
 
 ### All problems
 
@@ -87,6 +87,26 @@ My DSA and Leetcode solutions.
 | 560 | [Subarray Sum Equals K](0560-subarray-sum-equals-k/README.md) | Medium | Array, Hash Table, Prefix Sum | [Java](0560-subarray-sum-equals-k/subarray-sum-equals-k.java) |
 | 570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium | Database | [MySQL](0570-managers-with-at-least-5-direct-reports/managers-with-at-least-5-direct-reports.sql) |
 | 577 | [Employee Bonus](0577-employee-bonus/README.md) | Easy | Database | [MySQL](0577-employee-bonus/employee-bonus.sql) |
+| 584 | [Find Customer Referee](0584-find-customer-referee/README.md) | Easy | Database | [MySQL](0584-find-customer-referee/find-customer-referee.sql) |
+| 595 | [Big Countries](0595-big-countries/README.md) | Easy | Database | [MySQL](0595-big-countries/big-countries.sql) |
+| 608 | [Tree Node](0608-tree-node/README.md) | Medium | Database | [MySQL](0608-tree-node/tree-node.sql) |
+| 626 | [Exchange Seats](0626-exchange-seats/README.md) | Medium | Database | [MySQL](0626-exchange-seats/exchange-seats.sql) |
+| 627 | [Swap Sex of Employees](0627-swap-sex-of-employees/README.md) | Easy | Database | [MySQL](0627-swap-sex-of-employees/swap-sex-of-employees.sql) |
+| 704 | [Binary Search](0704-binary-search/README.md) | Easy | Array, Binary Search | [Java](0704-binary-search/binary-search.java) |
+| 875 | [Koko Eating Bananas](0875-koko-eating-bananas/README.md) | Medium | Array, Binary Search | [Java](0875-koko-eating-bananas/koko-eating-bananas.java) |
+| 918 | [Maximum Sum Circular Subarray](0918-maximum-sum-circular-subarray/README.md) | Medium | Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue | [Java](0918-maximum-sum-circular-subarray/maximum-sum-circular-subarray.java) |
+| 1004 | [Max Consecutive Ones III](1004-max-consecutive-ones-iii/README.md) | Medium | Array, Binary Search, Sliding Window, Prefix Sum | [Java](1004-max-consecutive-ones-iii/max-consecutive-ones-iii.java) |
+| 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/README.md) | Easy | Database | [MySQL](1068-product-sales-analysis-i/product-sales-analysis-i.sql) |
+| 1148 | [Article Views I](1148-article-views-i/README.md) | Easy | Database | [MySQL](1148-article-views-i/article-views-i.sql) |
+| 1280 | [Students and Examinations](1280-students-and-examinations/README.md) | Easy | Database | [MySQL](1280-students-and-examinations/students-and-examinations.sql) |
+| 1358 | [Number of Substrings Containing All Three Characters](1358-number-of-substrings-containing-all-three-characters/README.md) | Medium | Hash Table, String, Sliding Window | [Java](1358-number-of-substrings-containing-all-three-characters/number-of-substrings-containing-all-three-characters.java) |
+| 1378 | [Replace Employee ID With The Unique Identifier](1378-replace-employee-id-with-the-unique-identifier/README.md) | Easy | Database | [MySQL](1378-replace-employee-id-with-the-unique-identifier/replace-employee-id-with-the-unique-identifier.sql) |
+| 1581 | [Customer Who Visited but Did Not Make Any Transactions](1581-customer-who-visited-but-did-not-make-any-transactions/README.md) | Easy | Database | [MySQL](1581-customer-who-visited-but-did-not-make-any-transactions/customer-who-visited-but-did-not-make-any-transactions.sql) |
+| 1683 | [Invalid Tweets](1683-invalid-tweets/README.md) | Easy | Database | [MySQL](1683-invalid-tweets/invalid-tweets.sql) |
+| 1757 | [Recyclable and Low Fat Products](1757-recyclable-and-low-fat-products/README.md) | Easy | Database | [MySQL](1757-recyclable-and-low-fat-products/recyclable-and-low-fat-products.sql) |
+| 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | Database | [MySQL](1934-confirmation-rate/confirmation-rate.sql) |
+| 1967 | [Number of Strings That Appear as Substrings in Word](1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Easy | Array, String | [Java](1967-number-of-strings-that-appear-as-substrings-in-word/number-of-strings-that-appear-as-substrings-in-word.java) |
+| 2149 | [Rearrange Array Elements by Sign](2149-rearrange-array-elements-by-sign/README.md) | Medium | Array, Two Pointers, Simulation | [Java](2149-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.java) |
 
 <sub>Generated by LeetCode → GitHub Sync. Last submission: 2026-11-28.</sub>
 <!-- LC-SYNC:END -->

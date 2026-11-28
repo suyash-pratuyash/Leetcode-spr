@@ -1532,6 +1532,480 @@
           "hash": "b0b96fd734e66ed2da3e4f1917a8d0d4fbe6957ac707c2a6fc0852e69f6811f4"
         }
       }
+    },
+    "find-customer-referee": {
+      "id": 584,
+      "title": "Find Customer Referee",
+      "slug": "find-customer-referee",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0584-find-customer-referee",
+      "firstSolvedAt": 1789484067,
+      "solutions": {
+        "sql": {
+          "file": "0584-find-customer-referee/find-customer-referee.sql",
+          "lang": "MySQL",
+          "runtime": "569 ms",
+          "runtimePct": 46.7,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1789484067,
+          "hash": "b6a626705f07c00256db234ff24372030cc9cf02aa7fa0aa06b81e15363e31b1"
+        }
+      }
+    },
+    "big-countries": {
+      "id": 595,
+      "title": "Big Countries",
+      "slug": "big-countries",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0595-big-countries",
+      "firstSolvedAt": 1789484365,
+      "solutions": {
+        "sql": {
+          "file": "0595-big-countries/big-countries.sql",
+          "lang": "MySQL",
+          "runtime": "742 ms",
+          "runtimePct": 5,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1789484365,
+          "hash": "45ae25f2b811a51c9695014201a257e9ba70903f4b93124765fd2043ccd08c97"
+        }
+      }
+    },
+    "tree-node": {
+      "id": 608,
+      "title": "Tree Node",
+      "slug": "tree-node",
+      "difficulty": "Medium",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0608-tree-node",
+      "firstSolvedAt": 1790654967,
+      "solutions": {
+        "sql": {
+          "file": "0608-tree-node/tree-node.sql",
+          "lang": "MySQL",
+          "runtime": "490 ms",
+          "runtimePct": 75.5,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1790654967,
+          "hash": "b3bfadcd4624114291e5799da2efff738f74333489438f4933a7229fc65d3712"
+        }
+      }
+    },
+    "exchange-seats": {
+      "id": 626,
+      "title": "Exchange Seats",
+      "slug": "exchange-seats",
+      "difficulty": "Medium",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0626-exchange-seats",
+      "firstSolvedAt": 1790655245,
+      "solutions": {
+        "sql": {
+          "file": "0626-exchange-seats/exchange-seats.sql",
+          "lang": "MySQL",
+          "runtime": "335 ms",
+          "runtimePct": 84.3,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1790655245,
+          "hash": "dc1b6a5324681d6b5d568a01f135bfbcf63efa2e3b3ccd5d9e44f07a01b663c2"
+        }
+      }
+    },
+    "swap-sex-of-employees": {
+      "id": 627,
+      "title": "Swap Sex of Employees",
+      "slug": "swap-sex-of-employees",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "0627-swap-sex-of-employees",
+      "firstSolvedAt": 1790655658,
+      "solutions": {
+        "sql": {
+          "file": "0627-swap-sex-of-employees/swap-sex-of-employees.sql",
+          "lang": "MySQL",
+          "runtime": "284 ms",
+          "runtimePct": 50.3,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1790655658,
+          "hash": "bed5af90a73e12a7f108bffb94b6098338e792083867bf7836c120673863ae4a"
+        }
+      }
+    },
+    "binary-search": {
+      "id": 704,
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "dir": "0704-binary-search",
+      "firstSolvedAt": 1784196326,
+      "solutions": {
+        "java": {
+          "file": "0704-binary-search/binary-search.java",
+          "lang": "Java",
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "memory": "48.3 MB",
+          "memoryPct": 27.5,
+          "submittedAt": 1784196326,
+          "hash": "bbeffa29c818f6d052797259f41543d666cdd58aec513b4e2ce0b6b2b8fe2156"
+        }
+      }
+    },
+    "koko-eating-bananas": {
+      "id": 875,
+      "title": "Koko Eating Bananas",
+      "slug": "koko-eating-bananas",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "dir": "0875-koko-eating-bananas",
+      "firstSolvedAt": 1785582331,
+      "solutions": {
+        "java": {
+          "file": "0875-koko-eating-bananas/koko-eating-bananas.java",
+          "lang": "Java",
+          "runtime": "14 ms",
+          "runtimePct": 36.9,
+          "memory": "48.2 MB",
+          "memoryPct": 7.5,
+          "submittedAt": 1785582331,
+          "hash": "eb3dd5f805067310a7c4261144f6350bec75680b30f75cff2561827719fa05a1"
+        }
+      }
+    },
+    "maximum-sum-circular-subarray": {
+      "id": 918,
+      "title": "Maximum Sum Circular Subarray",
+      "slug": "maximum-sum-circular-subarray",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming",
+        "Queue",
+        "Monotonic Queue"
+      ],
+      "dir": "0918-maximum-sum-circular-subarray",
+      "firstSolvedAt": 1772863611,
+      "solutions": {
+        "java": {
+          "file": "0918-maximum-sum-circular-subarray/maximum-sum-circular-subarray.java",
+          "lang": "Java",
+          "runtime": "3 ms",
+          "runtimePct": 99.4,
+          "memory": "51.1 MB",
+          "memoryPct": 22.5,
+          "submittedAt": 1772863611,
+          "hash": "1346d32a82ae1993620fd1db13380006a43bd622b726889bd5cf8fdad080a5ab"
+        }
+      }
+    },
+    "max-consecutive-ones-iii": {
+      "id": 1004,
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "dir": "1004-max-consecutive-ones-iii",
+      "firstSolvedAt": 1775553380,
+      "solutions": {
+        "java": {
+          "file": "1004-max-consecutive-ones-iii/max-consecutive-ones-iii.java",
+          "lang": "Java",
+          "runtime": "3 ms",
+          "runtimePct": 98,
+          "memory": "52.1 MB",
+          "memoryPct": 91.4,
+          "submittedAt": 1775553380,
+          "hash": "bce300ec9867f0912753686e50e1844f9ecd77b931cd1e0be7cd0f0043fb5d98"
+        }
+      }
+    },
+    "product-sales-analysis-i": {
+      "id": 1068,
+      "title": "Product Sales Analysis I",
+      "slug": "product-sales-analysis-i",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "1068-product-sales-analysis-i",
+      "firstSolvedAt": 1790606275,
+      "solutions": {
+        "sql": {
+          "file": "1068-product-sales-analysis-i/product-sales-analysis-i.sql",
+          "lang": "MySQL",
+          "runtime": "1349 ms",
+          "runtimePct": 56.8,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1790606275,
+          "hash": "27c4e6ca0d3777e2dae380d2fc2f77a7539962e5911e8302e4cad3eb1a06f8fc"
+        }
+      }
+    },
+    "article-views-i": {
+      "id": 1148,
+      "title": "Article Views I",
+      "slug": "article-views-i",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "1148-article-views-i",
+      "firstSolvedAt": 1789484851,
+      "solutions": {
+        "sql": {
+          "file": "1148-article-views-i/article-views-i.sql",
+          "lang": "MySQL",
+          "runtime": "448 ms",
+          "runtimePct": 63.5,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1789484851,
+          "hash": "1f0be24bda6d532a05b7bcc118a1c1418fc06706ff2855e418e10c7ec1196ddb"
+        }
+      }
+    },
+    "students-and-examinations": {
+      "id": 1280,
+      "title": "Students and Examinations",
+      "slug": "students-and-examinations",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "1280-students-and-examinations",
+      "firstSolvedAt": 1791818513,
+      "solutions": {
+        "sql": {
+          "file": "1280-students-and-examinations/students-and-examinations.sql",
+          "lang": "MySQL",
+          "runtime": "967 ms",
+          "runtimePct": 82.1,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1791818513,
+          "hash": "82d64dfd31d0bab1ce0c29d0efaefbe74b2d01fdba04617930e1469117c88749"
+        }
+      }
+    },
+    "number-of-substrings-containing-all-three-characters": {
+      "id": 1358,
+      "title": "Number of Substrings Containing All Three Characters",
+      "slug": "number-of-substrings-containing-all-three-characters",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "dir": "1358-number-of-substrings-containing-all-three-characters",
+      "firstSolvedAt": 1782807293,
+      "solutions": {
+        "java": {
+          "file": "1358-number-of-substrings-containing-all-three-characters/number-of-substrings-containing-all-three-characters.java",
+          "lang": "Java",
+          "runtime": "10 ms",
+          "runtimePct": 96.1,
+          "memory": "46.2 MB",
+          "memoryPct": 40.5,
+          "submittedAt": 1782807293,
+          "hash": "5e0bbaaa75c4b5ade0677ad4c296267a3959931c207c590a75e552149e509152"
+        }
+      }
+    },
+    "replace-employee-id-with-the-unique-identifier": {
+      "id": 1378,
+      "title": "Replace Employee ID With The Unique Identifier",
+      "slug": "replace-employee-id-with-the-unique-identifier",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "1378-replace-employee-id-with-the-unique-identifier",
+      "firstSolvedAt": 1789663940,
+      "solutions": {
+        "sql": {
+          "file": "1378-replace-employee-id-with-the-unique-identifier/replace-employee-id-with-the-unique-identifier.sql",
+          "lang": "MySQL",
+          "runtime": "1684 ms",
+          "runtimePct": 22.5,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1789663940,
+          "hash": "16272894bb16d3c25b7465f7e037e2b3b1e7c4f0ff65308b46924b29fea34124"
+        }
+      }
+    },
+    "customer-who-visited-but-did-not-make-any-transactions": {
+      "id": 1581,
+      "title": "Customer Who Visited but Did Not Make Any Transactions",
+      "slug": "customer-who-visited-but-did-not-make-any-transactions",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "1581-customer-who-visited-but-did-not-make-any-transactions",
+      "firstSolvedAt": 1790607302,
+      "solutions": {
+        "sql": {
+          "file": "1581-customer-who-visited-but-did-not-make-any-transactions/customer-who-visited-but-did-not-make-any-transactions.sql",
+          "lang": "MySQL",
+          "runtime": "1357 ms",
+          "runtimePct": 78.5,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1790607302,
+          "hash": "70992072665cb5474215c36328004985a2fd641ee73b413c286a605548f2e175"
+        }
+      }
+    },
+    "invalid-tweets": {
+      "id": 1683,
+      "title": "Invalid Tweets",
+      "slug": "invalid-tweets",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "1683-invalid-tweets",
+      "firstSolvedAt": 1789485001,
+      "solutions": {
+        "sql": {
+          "file": "1683-invalid-tweets/invalid-tweets.sql",
+          "lang": "MySQL",
+          "runtime": "793 ms",
+          "runtimePct": 25.4,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1789485001,
+          "hash": "1da8934098525cf5edb0658a8d002eba19855e1a60046ecfd1e5796dd8347b80"
+        }
+      }
+    },
+    "recyclable-and-low-fat-products": {
+      "id": 1757,
+      "title": "Recyclable and Low Fat Products",
+      "slug": "recyclable-and-low-fat-products",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "1757-recyclable-and-low-fat-products",
+      "firstSolvedAt": 1789483844,
+      "solutions": {
+        "sql": {
+          "file": "1757-recyclable-and-low-fat-products/recyclable-and-low-fat-products.sql",
+          "lang": "MySQL",
+          "runtime": "660 ms",
+          "runtimePct": 39,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1789483844,
+          "hash": "071a97a75f64cf1a3ce5ce3e93b1dfdee2048c213bf899c3bd9c5f83f38179a7"
+        }
+      }
+    },
+    "confirmation-rate": {
+      "id": 1934,
+      "title": "Confirmation Rate",
+      "slug": "confirmation-rate",
+      "difficulty": "Medium",
+      "tags": [
+        "Database"
+      ],
+      "dir": "1934-confirmation-rate",
+      "firstSolvedAt": 1794821487,
+      "solutions": {
+        "sql": {
+          "file": "1934-confirmation-rate/confirmation-rate.sql",
+          "lang": "MySQL",
+          "runtime": "950 ms",
+          "runtimePct": 22.2,
+          "memory": "0B",
+          "memoryPct": 100,
+          "submittedAt": 1794821487,
+          "hash": "33735cd06902e9e7831b78621be2e2d12f430542d03494a0532f1e4b070e6bf1"
+        }
+      }
+    },
+    "number-of-strings-that-appear-as-substrings-in-word": {
+      "id": 1967,
+      "title": "Number of Strings That Appear as Substrings in Word",
+      "slug": "number-of-strings-that-appear-as-substrings-in-word",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "String"
+      ],
+      "dir": "1967-number-of-strings-that-appear-as-substrings-in-word",
+      "firstSolvedAt": 1782836311,
+      "solutions": {
+        "java": {
+          "file": "1967-number-of-strings-that-appear-as-substrings-in-word/number-of-strings-that-appear-as-substrings-in-word.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 85.9,
+          "memory": "43.7 MB",
+          "memoryPct": 6.4,
+          "submittedAt": 1782836311,
+          "hash": "9cf032ea5140a30b6f55fedebcaca667ecb9f81d1481676853b521133c3db409"
+        }
+      }
+    },
+    "rearrange-array-elements-by-sign": {
+      "id": 2149,
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Simulation"
+      ],
+      "dir": "2149-rearrange-array-elements-by-sign",
+      "firstSolvedAt": 1783259437,
+      "solutions": {
+        "java": {
+          "file": "2149-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.java",
+          "lang": "Java",
+          "runtime": "4 ms",
+          "runtimePct": 59.2,
+          "memory": "175.8 MB",
+          "memoryPct": 8.1,
+          "submittedAt": 1783259437,
+          "hash": "f0f4dddd8d4ee8038d52ba4063bf77fc05b123d9a121dc383ee1e0b403053716"
+        }
+      }
     }
   }
 }
