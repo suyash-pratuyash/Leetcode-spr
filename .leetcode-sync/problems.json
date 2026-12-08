@@ -2029,6 +2029,32 @@
           "hash": "68832b196afa1907a695577ccef9b75e9095b55964cf414dd957770b7f2fbb9c"
         }
       }
+    },
+    "largest-number": {
+      "id": 179,
+      "title": "Largest Number",
+      "slug": "largest-number",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "String",
+        "Greedy",
+        "Sorting"
+      ],
+      "dir": "0179-largest-number",
+      "firstSolvedAt": 1796748373,
+      "solutions": {
+        "java": {
+          "file": "0179-largest-number/largest-number.java",
+          "lang": "Java",
+          "runtime": "8 ms",
+          "runtimePct": 18.4,
+          "memory": "43.9 MB",
+          "memoryPct": 97.1,
+          "submittedAt": 1796748373,
+          "hash": "c3f0899b30e7cc57f677241859bb95b4061735f02635c446ca3ddbd56df83e91"
+        }
+      }
     }
   }
 }
