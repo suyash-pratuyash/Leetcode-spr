@@ -2055,6 +2055,30 @@
           "hash": "c3f0899b30e7cc57f677241859bb95b4061735f02635c446ca3ddbd56df83e91"
         }
       }
+    },
+    "isomorphic-strings": {
+      "id": 205,
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String"
+      ],
+      "dir": "0205-isomorphic-strings",
+      "firstSolvedAt": 1797872280,
+      "solutions": {
+        "java": {
+          "file": "0205-isomorphic-strings/isomorphic-strings.java",
+          "lang": "Java",
+          "runtime": "18 ms",
+          "runtimePct": 34.5,
+          "memory": "43.6 MB",
+          "memoryPct": 15.9,
+          "submittedAt": 1797872280,
+          "hash": "7783a0850c9a9f0b9f6b06dd482b5787f5cde457d9bebdb6e34e08bdb0bb0257"
+        }
+      }
     }
   }
 }
