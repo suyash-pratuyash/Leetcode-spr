@@ -2079,6 +2079,30 @@
           "hash": "7783a0850c9a9f0b9f6b06dd482b5787f5cde457d9bebdb6e34e08bdb0bb0257"
         }
       }
+    },
+    "word-pattern": {
+      "id": 290,
+      "title": "Word Pattern",
+      "slug": "word-pattern",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String"
+      ],
+      "dir": "0290-word-pattern",
+      "firstSolvedAt": 1797955322,
+      "solutions": {
+        "java": {
+          "file": "0290-word-pattern/word-pattern.java",
+          "lang": "Java",
+          "runtime": "1 ms",
+          "runtimePct": 91.9,
+          "memory": "41.9 MB",
+          "memoryPct": 91.4,
+          "submittedAt": 1797955322,
+          "hash": "58ad437cc89fe4c5534812243cbaeae5d9262bae31c878c69e6d3261c36f7edb"
+        }
+      }
     }
   }
 }
