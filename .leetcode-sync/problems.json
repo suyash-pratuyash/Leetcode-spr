@@ -2103,6 +2103,30 @@
           "hash": "58ad437cc89fe4c5534812243cbaeae5d9262bae31c878c69e6d3261c36f7edb"
         }
       }
+    },
+    "simplify-path": {
+      "id": 71,
+      "title": "Simplify Path",
+      "slug": "simplify-path",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Stack"
+      ],
+      "dir": "0071-simplify-path",
+      "firstSolvedAt": 1798450690,
+      "solutions": {
+        "java": {
+          "file": "0071-simplify-path/simplify-path.java",
+          "lang": "Java",
+          "runtime": "5 ms",
+          "runtimePct": 71.8,
+          "memory": "44.5 MB",
+          "memoryPct": 33.2,
+          "submittedAt": 1798450690,
+          "hash": "c580da6a9d9bad4e506a97d58c6b82cb6dc1720321f1c4e095d9985be93e223c"
+        }
+      }
     }
   }
 }
